@@ -1429,5 +1429,6 @@ Ce projet est à usage éducatif et pédagogique dans le cadre universitaire.
 **Statut :** Complet et fonctionnel  
 **Version Python :** 3.8+  
 **Version TensorFlow :** 2.8+  
-**Format :** Professionnel sans emojis ni icônes#   M 5 _ F o r e c a s t i n g _ L a b  
+**Format :** Professionnel sans emojis ni icônes#   M 5 _ F o r e c a s t i n g _ L a b 
+ 
  
